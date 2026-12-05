@@ -1,0 +1,1 @@
+Final project for Engineering w/ Machine Learning, compared performance of linear SVMs, nonlinear SVMs, and a DNN in their ability to classify injuries in subjects using joint angle data collected during gait
